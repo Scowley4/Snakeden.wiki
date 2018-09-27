@@ -19,9 +19,9 @@
  - Create automated tests on code functionality where possible
  - Integration testing of systems
  - User experience testing
-4. Backend Dev (Everyone)
+4. Backend Dev (Trent Folkman)
  - Game functionality, divide amongst coders by features
- - Come up with tasks
+ - Come up with tasks for others
 5. Frontend Dev (Dillon Astin)
  - Game Menu
  - Graphical APIs
