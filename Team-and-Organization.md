@@ -15,7 +15,7 @@
 2. Chief Architect (Brandon Fry)
  - Final say on project architecture and how systems interact
  - Helps team members follow PEP-8 standards (python)
-3. QA (Stephen Cowley, Trent Folkman)
+3. QA (Stephen Cowley)
  - Create automated tests on code functionality where possible
  - Integration testing of systems
  - User experience testing
