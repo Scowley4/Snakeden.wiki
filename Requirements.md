@@ -18,7 +18,7 @@ Create a game based off of Super Mario Bros. level 1 as well as a menu interface
 - November 12: Be able to generate and show the level(s) that we have designed. Also be able to show controls.
 - December 10: Be able to play a level from start to finish
 
-OBSTACLES/UNKNOWNS:
+## OBSTACLES/UNKNOWNS:
 - Unfamiliarity with pygames. How do we designed coherent and connected systems using tech that we aren’t familiar with?
 - The scope is hard to predict, because we don’t know hard this actually is. Features will likely be cut.
 - Is our code going to be compatible among Windows, Mac, and Linux? We have developers on all three.
