@@ -24,7 +24,4 @@ Create a game based off of Super Mario Bros. level 1 as well as a menu interface
 - Is our code going to be compatible among Windows, Mac, and Linux? We have developers on all three.
 - Koopa Troopa. Are they too fierce for Mario to handle?
 
-
-![Koopa](https://vignette.wikia.nocookie.net/nintendo/images/8/83/KoopaNSMB.png/revision/latest?cb=20110724132501&path-prefix=en =250x250)
-
-<img src="https://vignette.wikia.nocookie.net/nintendo/images/8/83/KoopaNSMB.png/revision/latest?cb=20110724132501&path-prefix=en" alt="alt text" width="250" height="250">
+<img src="https://vignette.wikia.nocookie.net/nintendo/images/8/83/KoopaNSMB.png/revision/latest?cb=20110724132501&path-prefix=en" alt="alt text" width="250" height="350">
