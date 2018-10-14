@@ -2,5 +2,4 @@ Status Report 01 (Sep. 29 2018) - [Status Report 01](https://docs.google.com/spr
 
 Status Report 02 (Oct. 6 2018) - [Status Report 02](https://docs.google.com/spreadsheets/d/1ehEWlfvSXM3E4VflAqu37FN8n5MYtmhwkQRMPXt2ZiU/edit?usp=sharing)
 
-Status Report 03 (Oct. 13 2018) - [Status Report 03]
-(https://docs.google.com/spreadsheets/d/1g_VOe8LrBZTunEa9WS07nPk8Jge4zNdG5RMcOa75szw/edit?usp=sharing)
+Status Report 03 (Oct. 13 2018) - [Status Report 03](https://docs.google.com/spreadsheets/d/1g_VOe8LrBZTunEa9WS07nPk8Jge4zNdG5RMcOa75szw/edit?usp=sharing)
