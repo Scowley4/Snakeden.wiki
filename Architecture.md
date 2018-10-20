@@ -10,6 +10,7 @@ Create a game in Python heavily based on the original Super Mario Bros. game fro
 
 ### TOP LEVEL ARCHITECTURE:
 
+![Architecture Chart](https://github.com/Scowley4/Snakeden/blob/master/charts/architecture.png)
 
 ### TECHNOLOGIES:
 
