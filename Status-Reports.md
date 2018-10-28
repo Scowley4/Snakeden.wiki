@@ -5,3 +5,5 @@ Status Report 02 (Oct. 6 2018) - [Status Report 02](https://docs.google.com/spre
 Status Report 03 (Oct. 13 2018) - [Status Report 03](https://docs.google.com/spreadsheets/d/1g_VOe8LrBZTunEa9WS07nPk8Jge4zNdG5RMcOa75szw/edit?usp=sharing)
 
 Status Report 04 (Oct. 20 2018) - [Status Report 04](https://docs.google.com/spreadsheets/d/1ouJ_FLExHhp2S52pOkh17xTlbadbLF7Lrie-XrnIpLI/edit?usp=sharing)
+
+Status Report 05 (Oct. 27 2018) - [Status Report 05](https://docs.google.com/spreadsheets/d/1zzGMINFTzO7UzE2Ls_PLAfVKJEQR9yX3-PKxPqKfVqU/edit?usp=sharing)
