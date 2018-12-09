@@ -15,3 +15,5 @@ Status Report 07 (Nov. 10 2018) - [Status Report 07](https://docs.google.com/spr
 Status Report 08 (Nov. 17 2018) - [Status Report 08](https://drive.google.com/open?id=1ZqQmU6KGeF0hNfUMU8fhgvGEdFqDGZP_J1OQGsnX9Ik)
 
 Status Report 09 (Dec. 1 2018) - [Status Report 09](https://docs.google.com/spreadsheets/d/162U6-A96iMCXzQiYzT8CnAYpUOROTDPYephgXMzuJno/edit?usp=sharing)
+
+Status Report 10 (Dec. 8 2018) - [Status Report 10](https://docs.google.com/spreadsheets/d/10_svGr_MU7UIUp3EsitKc6nZGs76kX79_i86e9VGcCo/edit?usp=sharing)
